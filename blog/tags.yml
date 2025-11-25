@@ -1,5 +1,28 @@
 
-test:
-  label: Test
-  permalink: /Test
-  description: It's a test tag
+ADL:
+  label: ADL
+  permalink: /ADL
+  description: Architecture Description Language
+
+
+SIMAP:
+  label: SIMAP
+  permalink: /SIMAP
+  description: SIMAP
+
+TOSCA:
+  label: TOSCA
+  permalink: /TOSCA
+  description: TOSCA
+
+YANG:
+  label: YANG
+  permalink: /YANG
+  description: YANG
+
+
+WIP:
+  label: WIP
+  permalink: /WIP
+  description: Work In Progress
+  
