@@ -1,5 +1,11 @@
 
-test:
-  label: Test
-  permalink: /Test
-  description: It's a test tag
+WebSemantic:
+  label: WebSemantic
+  permalink: /WebSemantic
+  description: Web Semantic
+
+
+WebData:
+  label: WebData
+  permalink: /WebData
+  description: Web Data
