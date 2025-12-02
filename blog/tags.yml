@@ -25,4 +25,15 @@ WIP:
   label: WIP
   permalink: /WIP
   description: Work In Progress
+
   
+NETCONF:
+  label: NETCONF
+  permalink: /NETCONF
+  description: NETCONF protocol
+
+  
+RESTCONF:
+  label: RESTCONF
+  permalink: /RESTCONF
+  description: RESTCONF protocol
