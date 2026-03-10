@@ -1,5 +1,35 @@
 
-test:
-  label: Test
-  permalink: /Test
-  description: It's a test tag
+research:
+  label: Research
+  permalink: /research
+  description: Posts about my research topics
+
+networking:
+  label: Networking
+  permalink: /networking
+  description: Posts about 5G/6G, IoT, and network technologies
+
+ai:
+  label: AI/ML
+  permalink: /ai-ml
+  description: Posts about artificial intelligence and machine learning
+
+teaching:
+  label: Teaching
+  permalink: /teaching
+  description: Posts about teaching experiences and pedagogy
+
+programming:
+  label: Programming
+  permalink: /programming
+  description: Posts about programming languages and software engineering
+
+personal:
+  label: Personal
+  permalink: /personal
+  description: Personal notes and reflections
+
+experiments:
+  label: Experiments
+  permalink: /experiments
+  description: Technical experiments and tutorials

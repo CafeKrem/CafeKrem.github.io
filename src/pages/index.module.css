@@ -1,23 +1,225 @@
-/**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
- */
-
+/* ── Hero ── */
 .heroBanner {
-  padding: 4rem 0;
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+  padding: 5rem 0 4rem;
+  background: #f8f9fa;
 }
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
+[data-theme='dark'] .heroBanner {
+  background: #1a1a2e;
+}
+
+.heroContent {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.heroText {
+  flex: 1;
+}
+
+.heroTitle {
+  font-size: 3rem;
+  margin-bottom: 0.25rem;
+}
+
+.heroSubtitle {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.heroAffiliation {
+  font-size: 1rem;
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 1rem;
+}
+
+.heroDescription {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 1.5rem;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.heroImage {
+  flex-shrink: 0;
+}
+
+.avatar {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid var(--ifm-color-primary);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+@media screen and (max-width: 768px) {
+  .heroContent {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .heroTitle {
+    font-size: 2.2rem;
+  }
+  .heroButtons {
+    justify-content: center;
+  }
+  .avatar {
+    width: 160px;
+    height: 160px;
   }
 }
 
-.buttons {
+/* ── Highlights ── */
+.highlights {
+  padding: 5rem 0;
+  background: #ffffff;
+}
+
+[data-theme='dark'] .highlights {
+  background: var(--ifm-background-surface-color);
+}
+
+.highlightCol {
+  margin-bottom: 2rem;
+}
+
+.highlightCard {
+  background: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 16px;
+  padding: 3rem 2.5rem;
+  height: 100%;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.highlightCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.12);
+  border-color: var(--ifm-color-primary-lighter);
+}
+
+.highlightEmoji {
+  font-size: 5rem;
+  margin-bottom: 1.5rem;
+  display: block;
+  line-height: 1;
+}
+
+.highlightCard h3 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: var(--ifm-heading-color);
+  line-height: 1.2;
+}
+
+.highlightCard p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 1.75rem;
+  min-height: 5rem;
+}
+
+.highlightCard .button {
+  font-size: 1rem;
+  padding: 0.75rem 2rem;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 996px) {
+  .highlightCard {
+    padding: 2.5rem 2rem;
+  }
+  
+  .highlightEmoji {
+    font-size: 4rem;
+  }
+  
+  .highlightCard h3 {
+    font-size: 1.75rem;
+  }
+  
+  .highlightCard p {
+    font-size: 1rem;
+    min-height: auto;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .highlights {
+    padding: 3rem 0;
+  }
+  
+  .highlightCard {
+    padding: 2rem 1.5rem;
+  }
+  
+  .highlightEmoji {
+    font-size: 3.5rem;
+  }
+  
+  .highlightCard h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* ── Skills ── */
+.skills {
+  padding: 4rem 0;
+  background: var(--ifm-color-emphasis-100);
+}
+
+.sectionTitle {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.skillsGrid {
   display: flex;
-  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
   justify-content: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.skillCategory {
+  text-align: center;
+  min-width: 160px;
+}
+
+.skillCategory h4 {
+  color: var(--ifm-color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.skillTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  justify-content: center;
+}
+
+.skillTag {
+  background: var(--ifm-color-primary);
+  color: #fff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
 }
